@@ -1,0 +1,147 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff; 
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 96px 0 96px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00796b;
+    
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+}
+
+.contact-us {
+    background-color: #00796b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+main {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+}
+
+.text-content {
+    max-width: 40%;
+    text-align: left;
+}
+
+h1 {
+    font-size: 40px;
+    color: #00796b;
+}
+.header-actions{
+    height: 20px;
+    display: flex;
+    justify-content: right;
+    column-gap: 18px;
+   
+}
+
+.get-started-btn {
+    background-color: #00796b;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.sign-in-btn{
+    border: none;
+    padding: 10px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 0px;
+
+}
+.search-btn{
+ border: none;
+ background-color: rgb(221, 215, 215);
+ height: 30px;
+ width: 30px;
+ border-radius: 100%;   
+}
+.search-btn img{
+    padding-top: 5px;
+    padding-left: 5px;
+    height: 20px;
+    width: 20px;
+}
+.disclaimer{
+    text-align: center;
+    height:450px;
+    width: 960px;
+    padding: 50px;
+    background-image: url(banaer.png);
+    background-repeat: no-repeat;
+    background-position: center top;
+
+}
+
+img.arrow{
+    height: 8px;
+}
+.i{
+    height: 40px;
+    width: 375px;
+    border: none;
+    border-radius: 375px;
+    te
+}
+.features{
+    align-items: center;
+    padding: 50px;
+}
+h2{
+    color: #00796b;
+}
+.icon-box{
+    border: none;
+ background-color: rgb(221, 215, 215);
+ height: 70px;
+ width: 70px;
+ border-radius: 20%; 
+}
+.fet{
+    margin-top: 20px;
+    text-align: center; 
+}
+.plan{
+    text-align: center;
+    margin-top: 10px;
+}
+.one{
+    display: flex;
+    justify-content: left;
+    padding: 50px;
+    gap: 30px;
+   
+}
+
