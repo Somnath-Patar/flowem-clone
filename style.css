@@ -1,3 +1,9 @@
+:root{
+    --text-color: rgb(255, 47, 0);
+    --text-size: 25px;
+}
+
+
 body {
     font-family: sans-serif;
     margin: 0;
@@ -10,13 +16,12 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0 96px 0 96px;
+    padding: 0 96px 0 96px; 
 }
 
 .logo {
-    font-size: 24px;
-    font-weight: bold;
-    color: #00796b;
+    font-size:var(--text-size);
+    color:var(--text-color);
     
 }
 
@@ -55,7 +60,7 @@ main {
 h1 {
     font-size: 40px;
     color: #00796b;
-}
+} 
 .header-actions{
     height: 20px;
     display: flex;
@@ -112,12 +117,13 @@ img.arrow{
     height: 40px;
     width: 375px;
     border: none;
-    border-radius: 375px;
-    te
+    border-radius: 20px;
+   
 }
 .features{
     align-items: center;
-    padding: 50px;
+    padding: 20px;
+    margin-left: 100px;
 }
 h2{
     color: #00796b;
@@ -133,15 +139,19 @@ h2{
     margin-top: 20px;
     text-align: center; 
 }
-.plan{
+.plan, .engage, .time{
     text-align: center;
     margin-top: 10px;
 }
-.one{
+.one, .two, .three{
     display: flex;
     justify-content: left;
-    padding: 50px;
+    margin-left: 100px;
     gap: 30px;
-   
 }
-
+.img{
+    display: flex;
+}
+.men{
+    margin-top: 50px;
+}
